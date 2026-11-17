@@ -1,6 +1,6 @@
 cask "arrowslit" do
-  version "0.12.14"
-  sha256 "89eac0a500b79ed39df6fbc76f7650f9fb9163ed08c70783a48454c419bac09c"
+  version "0.12.15"
+  sha256 "d703a084a334ad188174cd6f58c85ed75d9fe18442e795f2435f4256a811797b"
 
   url "https://github.com/j4yop/arrowslit/releases/download/v#{version}/Arrowslit-#{version}.dmg"
   name "Arrowslit"
